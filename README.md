@@ -1,6 +1,5 @@
 # IncidentIQ
 
-
 IncidentIQ is an intelligent IT incident analysis platform that helps support engineers investigate incidents faster by using historical data, semantic similarity, Root Cause Analysis, Machine Learning, recommendations, and recurring pattern detection.
 
 1. Create and Manage Incidents
